@@ -1,0 +1,36 @@
+{
+  "name": "srcset-budget",
+  "version": "1.0.0",
+  "description": "Choose responsive image widths across a collection under one shared variant count.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": "github:abdallah-mosulhy/srcset-budget",
+  "homepage": "https://abdallah-mosulhy.github.io/srcset-budget/",
+  "exports": "./engine.mjs",
+  "bin": {
+    "srcset-budget": "./cli.mjs"
+  },
+  "scripts": {
+    "build": "node bundle.mjs",
+    "test": "node --test engine.test.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "engine.mjs",
+    "example.json",
+    "README.ar.md",
+    "index.html",
+    "preview.png"
+  ],
+  "keywords": [
+    "srcset",
+    "responsive-images",
+    "performance",
+    "eleventy",
+    "optimization",
+    "webp"
+  ]
+}

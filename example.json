@@ -1,0 +1,245 @@
+{
+  "budget": 9,
+  "assets": [
+    {
+      "id": "cover",
+      "traffic": [
+        {
+          "css": 360,
+          "dpr": 1,
+          "views": 2100
+        },
+        {
+          "css": 390,
+          "dpr": 2,
+          "views": 3300
+        },
+        {
+          "css": 640,
+          "dpr": 1.5,
+          "views": 1300
+        },
+        {
+          "css": 1200,
+          "dpr": 1,
+          "views": 840
+        },
+        {
+          "css": 960,
+          "dpr": 2,
+          "views": 460
+        }
+      ],
+      "variants": [
+        {
+          "width": 240,
+          "bytes": 5180
+        },
+        {
+          "width": 320,
+          "bytes": 7146
+        },
+        {
+          "width": 400,
+          "bytes": 9532
+        },
+        {
+          "width": 480,
+          "bytes": 11566
+        },
+        {
+          "width": 512,
+          "bytes": 12536
+        },
+        {
+          "width": 640,
+          "bytes": 15906
+        },
+        {
+          "width": 720,
+          "bytes": 18140
+        },
+        {
+          "width": 800,
+          "bytes": 20638
+        },
+        {
+          "width": 960,
+          "bytes": 24874
+        },
+        {
+          "width": 1200,
+          "bytes": 32088
+        },
+        {
+          "width": 1440,
+          "bytes": 39328
+        },
+        {
+          "width": 1920,
+          "bytes": 53588
+        }
+      ],
+      "baseline": [
+        640,
+        1200,
+        1920
+      ]
+    },
+    {
+      "id": "tile",
+      "traffic": [
+        {
+          "css": 224,
+          "dpr": 1,
+          "views": 25000
+        },
+        {
+          "css": 256,
+          "dpr": 2,
+          "views": 18000
+        },
+        {
+          "css": 336,
+          "dpr": 2,
+          "views": 9400
+        },
+        {
+          "css": 384,
+          "dpr": 3,
+          "views": 1600
+        }
+      ],
+      "variants": [
+        {
+          "width": 240,
+          "bytes": 5160
+        },
+        {
+          "width": 320,
+          "bytes": 6810
+        },
+        {
+          "width": 400,
+          "bytes": 8708
+        },
+        {
+          "width": 480,
+          "bytes": 10426
+        },
+        {
+          "width": 512,
+          "bytes": 10818
+        },
+        {
+          "width": 640,
+          "bytes": 13436
+        },
+        {
+          "width": 720,
+          "bytes": 15504
+        },
+        {
+          "width": 800,
+          "bytes": 17420
+        },
+        {
+          "width": 960,
+          "bytes": 20710
+        },
+        {
+          "width": 1200,
+          "bytes": 26548
+        },
+        {
+          "width": 1440,
+          "bytes": 32334
+        },
+        {
+          "width": 1920,
+          "bytes": 43858
+        }
+      ],
+      "baseline": [
+        640,
+        1200,
+        1920
+      ]
+    },
+    {
+      "id": "logo",
+      "traffic": [
+        {
+          "css": 160,
+          "dpr": 1,
+          "views": 1500
+        },
+        {
+          "css": 240,
+          "dpr": 2,
+          "views": 1600
+        },
+        {
+          "css": 320,
+          "dpr": 3,
+          "views": 600
+        }
+      ],
+      "variants": [
+        {
+          "width": 240,
+          "bytes": 1250
+        },
+        {
+          "width": 320,
+          "bytes": 1608
+        },
+        {
+          "width": 400,
+          "bytes": 2038
+        },
+        {
+          "width": 480,
+          "bytes": 2468
+        },
+        {
+          "width": 512,
+          "bytes": 2610
+        },
+        {
+          "width": 640,
+          "bytes": 3278
+        },
+        {
+          "width": 720,
+          "bytes": 3756
+        },
+        {
+          "width": 800,
+          "bytes": 4210
+        },
+        {
+          "width": 960,
+          "bytes": 5240
+        },
+        {
+          "width": 1200,
+          "bytes": 6804
+        },
+        {
+          "width": 1440,
+          "bytes": 8474
+        },
+        {
+          "width": 1920,
+          "bytes": 12174
+        }
+      ],
+      "baseline": [
+        640,
+        1200,
+        1920
+      ]
+    }
+  ]
+}

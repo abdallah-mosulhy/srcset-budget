@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Srcset Budget · Responsive image width planner</title>
+<meta name="description" content="Choose responsive image widths across a whole site under one file count. Compare encoded byte sizes and traffic, then export the width map.">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="frame between">
+<strong><svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><path d="M3 25V5h28v20zM3 25l11-13 6 7 4-4 7 9" stroke="currentColor" fill="none" stroke-width="2.5"/><circle cx="24" cy="10" r="2.5" fill="currentColor"/></svg>Srcset Budget</strong>
+<a href="https://github.com/abdallah-mosulhy/srcset-budget" rel="noreferrer">GitHub ↗</a>
+</div></header>
+<main class="frame">
+<div class="hero between"><div><h1>Where should you spend your image budget?</h1>
+<p>Choose widths across all assets to minimize modeled transfer under one file limit.</p></div>
+<div class="actions"><button id="reset">Example</button><button class="main" id="edit">Edit catalog</button></div></div>
+<section id="editor" hidden class="panel">
+<div class="between"><h2>Catalog JSON</h2><button id="load">Open JSON</button><input type="file" id="input" hidden accept=".json"></div>
+<p>Supply candidate widths and byte sizes for each asset. Add traffic samples with layout width in CSS pixels, device pixel ratio and views. Omit baseline to compare with all candidates.</p>
+<textarea id="json" aria-label="Catalog JSON" autocomplete="off" spellcheck="false" rows="14"></textarea>
+<p id="invalid" role="alert" hidden></p>
+<div class="actions"><button id="apply" class="main">Use catalog</button><button id="cancel">Cancel</button></div>
+</section>
+<div id="source"></div>
+<section class="hero-grid">
+<div class="panel chart">
+<div class="between"><h2>Variant limit</h2><label><input type="number" aria-label="Maximum files" id="count" step="1"> files</label></div>
+<input type="range" aria-label="Variant limit" id="budget" step="1">
+<div class="between axis"><span id="min"></span><span id="max"></span></div>
+<div class="between caption"><strong>Modeled transfer</strong><span>Fewer bytes ↓</span></div>
+<svg id="curve" viewBox="0 0 600 154" preserveAspectRatio="none" role="img" aria-label="Best transfer size at each file limit"></svg>
+<p id="marginal"></p>
+</div>
+<div class="panel score" aria-live="polite">
+<div><p>Compared with baseline</p><strong id="delta"></strong><p id="cost"></p></div>
+<div id="metric"></div>
+</div>
+</section>
+<section class="panel allocation">
+<div class="between"><h2>Recommended widths</h2><div class="actions"><button id="save">Save catalog ↓</button><button id="widths" class="main">Width map ↓</button></div></div>
+<p>Select an asset to compare its requests and import local variant sizes.</p>
+<div id="assets"></div>
+</section>
+<section class="panel detail">
+<div class="between"><h2 id="title"></h2><div class="actions"><button id="variants">Use local files</button><input type="file" multiple id="images" hidden><button id="report">Full report ↓</button></div></div>
+<p>Use a single family such as hero-480.webp and hero-960.webp. Only filenames and sizes are read. This resets the selected asset’s baseline to all imported widths.</p>
+<p id="warning" role="alert" hidden></p>
+<div class="scroll"><table><thead><tr><th>CSS px</th><th>DPR</th><th>Views</th><th>Need</th><th>Before</th><th>Selected</th><th>Per view</th><th>Change</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<details class="panel"><summary>What do these estimates mean?</summary>
+<p>Each sample requests the smallest selected width at least as large as CSS width × DPR, rounded up. A candidate must cover every sample assigned to it. The plan uses at most the selected number of files, leaving slots unused if more files cannot reduce transfer.</p>
+<p>Transfer is the sum of encoded bytes times modeled views, without cache reuse, network overhead or format switching. Storage counts each selected file once. Sizes use decimal units. Browser choice can differ with sizes hints, caching, browser heuristics and device settings. Verify with your own layout and network tools.</p>
+<p>The sample contains measured WebP sizes from three original geometric fixtures and synthetic traffic. Local imports trust the widths in filenames. The planner never reads image contents, resizes images or uploads your data. A width map contains an array of pixel widths for each asset ID.</p>
+</details>
+</main>
+<script>/*LOGIC*/</script>
+</body></html>
