@@ -1,6 +1,10 @@
-# Srcset Budget
+# Srcset Budget · Responsive image width planning
 
 **You can build nine image files. Which widths belong to which image?**
+
+[**Open the live demo ↗**](https://abdallah-mosulhy.github.io/srcset-budget/) · [More examples](https://abdallah-mosulhy.github.io/kitfold-html/examples.html) · No sign-in
+
+[![Three images → Choose a file budget → Compare transfer](walkthrough.gif)](https://abdallah-mosulhy.github.io/srcset-budget/)
 
 Allocate a shared file limit across a collection of responsive images. Use measured encoding sizes, layout widths, device pixel ratios and request frequency to minimize modeled transfer. Export a width map for your build or explore the trade-off in the browser.
 
@@ -152,3 +156,8 @@ node browser.cjs
 [Gatsby #38794](https://github.com/gatsbyjs/gatsby/issues/38794) discusses image build time. [Next.js #44244](https://github.com/vercel/next.js/issues/44244) covers image sizing surprises. [Responsive Breakpoints](https://responsivebreakpoints.com/) helps choose sizes for individual images and [RespImageLint](https://ausi.github.io/respimagelint/docs.html) checks markup. Srcset Budget handles the separate decision of how to divide one file limit among many assets.
 
 [MIT license](LICENSE)
+
+## Related tools
+
+- [HAR Echoes](https://github.com/abdallah-mosulhy/har-echoes) — Find identical response bodies served from different URLs.
+- [Screenshot Lanes](https://github.com/abdallah-mosulhy/screenshot-lanes) — Find the tiny visual change hidden by a large layout shift.
